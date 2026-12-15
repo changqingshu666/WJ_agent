@@ -1,0 +1,6 @@
+page.html
+*.pyc
+__pycache__/
+.env
+notes2.txt
+practice_scripts.py
