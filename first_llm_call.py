@@ -14,7 +14,7 @@ response = client.chat.completions.create(
         {"role": "system", "content": "你是一个资深的 AI Agent 开发导师。"},
         {"role": "user", "content": "请用一句话跟我打个招呼，并告诉我今天该学什么。"},
     ],
-    extra_body={"thinking": {"type": "enabled"}, "reasoing_effort": "low"},
+    extra_body={"thinking": {"type": "enabled"}, "reasoning_effort": "low"},
 )
 
 print(response.choices[0].message.content)
