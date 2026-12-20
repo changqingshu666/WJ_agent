@@ -19,23 +19,23 @@ stream = client.chat.completions.create(
 
 collected = ""
 for chunk in stream:
-    delta = chunk.choices[0].delta
+    delta1 = chunk.choices[0].delta
 
-    reasoning = getattr(
-        delta,
+    think_piece = getattr(
+        delta1,
         "reasoning_content",
         None,
     )
-    if reasoning:
+    if think_piece:
         print(
-            f"[思考]{reasoning}",
+            f"[思考]{think_piece}",
             end="",
             flush=True,
         )
 
-    if delta.content:
-        collected += delta.content
-        print(delta.content, end="", flush=True)
+    if delta1.content:
+        collected += delta1.content
+        print(delta1.content, end="", flush=True)
 
 print("\n---完整拼接结果---")
 print(collected)
